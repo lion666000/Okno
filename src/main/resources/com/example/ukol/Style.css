@@ -1,0 +1,48 @@
+.root{
+    -fx-background-color: rgb(255, 212, 128);
+
+    -fx-background-radius: 8px;
+}
+
+.button{
+    -fx-background-color: lightgrey;
+    -fx-border-color: grey;
+
+    -fx-background-radius: 8px;
+    -fx-border-radius: 5px;
+
+    -fx-font-family: "Comic Sans MS";
+}
+
+.text-field{
+    -fx-background-color: white;
+    -fx-border-color: lightgrey;
+
+    -fx-background-radius: 8px;
+    -fx-border-radius: 5px;
+
+    -fx-font-family: Alef;
+}
+
+.list-view{
+    -fx-background-color: white;
+    -fx-border-color: lightgrey;
+
+    -fx-background-radius: 12px;
+    -fx-border-radius: 10px;
+
+    -fx-font-family: Alef;
+
+}
+
+/* Remove inner background */
+.list-view .virtual-flow,
+.list-view .virtual-flow > .corner {
+    -fx-background-color: transparent;
+}
+
+/* Make cells transparent */
+.list-view .list-cell {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+}
